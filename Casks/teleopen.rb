@@ -1,8 +1,8 @@
 cask "teleopen" do
-  version "0.1.9"
-  sha256 "3e098edfc08cfa53c064467121823f34d728d48feb6407738e322e52108406eb"
+  version "0.1.10"
+  sha256 "e87845b61bfe6fafc13a3d51b6a3cd5f9f8bf6ea14236057b2a0cc1c085d9123"
 
-  url "https://github.com/double-thinker/teleopen/releases/download/v0.1.9/teleopen-0.1.9-macos-universal.zip"
+  url "https://github.com/double-thinker/teleopen/releases/download/v0.1.10/teleopen-0.1.10-macos-universal.zip"
   name "Teleopen"
   desc "Receive links and OAuth callbacks from paired devices over Tailscale"
   homepage "https://github.com/double-thinker/teleopen"
